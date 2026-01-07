@@ -1,0 +1,1 @@
+pip install chromadb pandas sentence-transformers
